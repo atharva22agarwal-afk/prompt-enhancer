@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+**/node_modules/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# Next.js build & cache
+.next/
+**/.next/
+out/
+**/out/
+*.tsbuildinfo
+.turbo/
+**/coverage/
+
+# Test caches & offline eval artifacts
+.pytest_cache/
+**/.pytest_cache/
+.deepeval/
+**/.deepeval/
+
+# Environment & credentials
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+
+# Runtime & PIDs
+.pid
+*.log
+%LOCALAPPDATA%/PromptEnhancer/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
